@@ -1,0 +1,86 @@
+
+Magic 8.3 revision 623 - Compiled on Tue Mar 17 08:19:38 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.530-0-g8afc834
+Cell st_buf_1v8 read from current working directory
+Extracting st_buf_1v8 into st_buf_1v8.ext:
+exttosim finished.
+Adding  a_211_86#
+Adding  a_119_338#
+Adding  a_119_86#
+Adding  VGND
+Adding  VPWR; Tnew = 0.10ns, Told = 0.00ns
+Adding  A; Tnew = 0.15ns, Told = 0.00ns
+Adding  X; Tnew = 0.04ns, Told = 0.00ns
+Total Nets: 7
+Nets extracted: 7 (1.000000)
+Nets output: 7 (1.000000)
+exttospice finished.
+Cell ro_custom_macro read from current working directory
+Cell st_buf_1v8_row0 read from current working directory
+Cell st_buf_1v8_core read from current working directory
+Cell nand3_dly_1v8 read from current working directory
+Cell moscap_row0_1v8 read from current working directory
+Cell moscap_1v8 read from current working directory
+Cell inv_dly_1v8 read from current working directory
+Cell buf_inv2_1v8 read from current working directory
+Cell buf_inv1_1v8 read from current working directory
+Extracting ro_pex_tmp into ro_pex_tmp.ext:
+freeMagic called with NULL argument.
+ro_pex_tmp: 5 warnings
+Total of 5 warnings.
+exttospice finished.
+exttosim finished.
+Adding  a_244_2806#
+Adding  a_144_2780#
+Adding  a_1231_2806#
+Adding  a_1139_3058#
+Adding  a_144_260#
+Adding  a_1139_2806#
+Adding  a_144_2188#
+Adding  a_244_2214#
+Adding  a_1231_2214#
+Adding  a_1139_2550#
+Adding  a_2077_1755#
+Adding  a_1139_2214#
+Adding  a_244_1606#
+Adding  a_144_1580#
+Adding  a_1231_1606#
+Adding  a_1139_1858#
+Adding  a_1139_1606#
+Adding  a_144_988#
+Adding  a_244_1014#
+Adding  a_1231_1014#
+Adding  a_1139_1350#
+Adding  a_1139_1014#
+Adding  a_74_286#
+Adding  a_1631_286#
+Adding  a_244_286#; Tnew = 0.00ns, Told = -69.99ns
+Adding  a_444_286#; Tnew = 0.00ns, Told = -63.30ns
+Adding  a_1539_658#
+Adding  a_1539_286#
+Adding  VGND
+Adding  VPWR; Tnew = 0.75ns, Told = 0.00ns
+Adding  ro_clk; Tnew = 0.05ns, Told = 0.00ns
+Adding  en; Tnew = 0.08ns, Told = 0.00ns
+Adding  rst_n; Tnew = 0.06ns, Told = 0.00ns
+Total Nets: 33
+Nets extracted: 33 (1.000000)
+Nets output: 33 (1.000000)
+exttospice finished.
+=== PEX UNIFICADA (st_buf_1v8 R+C + ro_custom_macro C-only e R+C) CONCLUIDA ===

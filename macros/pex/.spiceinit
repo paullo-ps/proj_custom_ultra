@@ -1,0 +1,7 @@
+* Configuracao local do ngspice para SkyWater sky130A
+set ngbehavior=hsa
+set skywaterpdk
+set ng_nomodcheck
+set num_threads=6
+option noinit
+option klu

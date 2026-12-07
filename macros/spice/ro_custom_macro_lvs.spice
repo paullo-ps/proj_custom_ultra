@@ -1,0 +1,86 @@
+* Netlist LVS de referencia (plano) para ro_custom_macro (63 MOSFETs 1.8V)
+* Portas: en, rst_n (entradas), ro_clk (saida do anel bufferizada), VPWR (1.8V), VGND (0V)
+* Cada estagio usa celula de atraso (L=0.50um) + moscap NMOS (2.20x2.00um) + st_buf_1v8 (L=0.15um, razao 2:1)
+.subckt ro_custom_macro en rst_n ro_clk VPWR VGND
+
+* --- Estagio 0: nand3_dly_1v8 + moscap_0 + st_buf_0 ---
+* Porta NAND3 de entrada: funde habilitacao (en), reset (rst_n) e realimentacao (n4) para partida sem 'X'
+X0_NP1 n0i n4    VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X0_NP2 n0i en    VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X0_NP3 n0i rst_n VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X0_NN1 n0i    n4    s0_n1 VGND sky130_fd_pr__nfet_01v8 w=1.26 l=0.50
+X0_NN2 s0_n1  en    s0_n2 VGND sky130_fd_pr__nfet_01v8 w=1.26 l=0.50
+X0_NN3 s0_n2  rst_n VGND  VGND sky130_fd_pr__nfet_01v8 w=1.26 l=0.50
+
+* Capacitor MOS de carga no no intermediario n0i (ajusta constante RC para ~100 MHz nominais)
+X0_CAP VGND n0i VGND VGND sky130_fd_pr__nfet_01v8 w=2.20 l=2.00
+
+* Schmitt Trigger 1.8V (st_buf_0): pilha PMOS/NMOS em razao 2:1 com feedback MP3/MN3 + inversor de saida MP4/MN4
+X0_MP1 s0_mp n0i  VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X0_MP2 s0_yn n0i  s0_mp VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X0_MP3 VGND  s0_yn s0_mp VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+X0_MP4 n0    s0_yn VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.26 l=0.15
+X0_MN1 s0_mn n0i  VGND  VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X0_MN2 s0_yn n0i  s0_mn VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X0_MN3 VPWR  s0_yn s0_mn VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+X0_MN4 n0    s0_yn VGND  VGND sky130_fd_pr__nfet_01v8 w=0.63 l=0.15
+
+* --- Estagio 1: inv_dly_1 + moscap_1 + st_buf_1 ---
+X1_IP  n1i n0 VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X1_IN  n1i n0 VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.50
+X1_CAP VGND n1i VGND VGND sky130_fd_pr__nfet_01v8 w=2.20 l=2.00
+X1_MP1 s1_mp n1i  VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X1_MP2 s1_yn n1i  s1_mp VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X1_MP3 VGND  s1_yn s1_mp VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+X1_MP4 n1    s1_yn VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.26 l=0.15
+X1_MN1 s1_mn n1i  VGND  VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X1_MN2 s1_yn n1i  s1_mn VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X1_MN3 VPWR  s1_yn s1_mn VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+X1_MN4 n1    s1_yn VGND  VGND sky130_fd_pr__nfet_01v8 w=0.63 l=0.15
+
+* --- Estagio 2: inv_dly_2 + moscap_2 + st_buf_2 ---
+X2_IP  n2i n1 VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X2_IN  n2i n1 VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.50
+X2_CAP VGND n2i VGND VGND sky130_fd_pr__nfet_01v8 w=2.20 l=2.00
+X2_MP1 s2_mp n2i  VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X2_MP2 s2_yn n2i  s2_mp VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X2_MP3 VGND  s2_yn s2_mp VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+X2_MP4 n2    s2_yn VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.26 l=0.15
+X2_MN1 s2_mn n2i  VGND  VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X2_MN2 s2_yn n2i  s2_mn VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X2_MN3 VPWR  s2_yn s2_mn VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+X2_MN4 n2    s2_yn VGND  VGND sky130_fd_pr__nfet_01v8 w=0.63 l=0.15
+
+* --- Estagio 3: inv_dly_3 + moscap_3 + st_buf_3 ---
+X3_IP  n3i n2 VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X3_IN  n3i n2 VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.50
+X3_CAP VGND n3i VGND VGND sky130_fd_pr__nfet_01v8 w=2.20 l=2.00
+X3_MP1 s3_mp n3i  VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X3_MP2 s3_yn n3i  s3_mp VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X3_MP3 VGND  s3_yn s3_mp VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+X3_MP4 n3    s3_yn VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.26 l=0.15
+X3_MN1 s3_mn n3i  VGND  VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X3_MN2 s3_yn n3i  s3_mn VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X3_MN3 VPWR  s3_yn s3_mn VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+X3_MN4 n3    s3_yn VGND  VGND sky130_fd_pr__nfet_01v8 w=0.63 l=0.15
+
+* --- Estagio 4: inv_dly_4 + moscap_4 + st_buf_4 ---
+X4_IP  n4i n3 VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.50
+X4_IN  n4i n3 VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.50
+X4_CAP VGND n4i VGND VGND sky130_fd_pr__nfet_01v8 w=2.20 l=2.00
+X4_MP1 s4_mp n4i  VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X4_MP2 s4_yn n4i  s4_mp VPWR sky130_fd_pr__pfet_01v8 w=1.68 l=0.15
+X4_MP3 VGND  s4_yn s4_mp VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+X4_MP4 n4    s4_yn VPWR  VPWR sky130_fd_pr__pfet_01v8 w=1.26 l=0.15
+X4_MN1 s4_mn n4i  VGND  VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X4_MN2 s4_yn n4i  s4_mn VGND sky130_fd_pr__nfet_01v8 w=0.84 l=0.15
+X4_MN3 VPWR  s4_yn s4_mn VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+X4_MN4 n4    s4_yn VGND  VGND sky130_fd_pr__nfet_01v8 w=0.63 l=0.15
+
+* --- Buffer de saida buf_out_1v8 (inversor 1x -> inversor 4x, isola o laco do anel) ---
+XB_MP1 yb     n4 VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.84 l=0.15
+XB_MN1 yb     n4 VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XB_MP2 ro_clk yb VPWR VPWR sky130_fd_pr__pfet_01v8 w=3.36 l=0.15
+XB_MN2 ro_clk yb VGND VGND sky130_fd_pr__nfet_01v8 w=1.68 l=0.15
+
+.ends ro_custom_macro

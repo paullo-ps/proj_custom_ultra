@@ -1,0 +1,73 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO ro_custom_macro
+  CLASS BLOCK ;
+  FOREIGN ro_custom_macro ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 13.500 BY 17.600 ;
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 1.050000 ;
+    PORT
+      LAYER met3 ;
+        RECT 1.670 0.000 2.270 0.550 ;
+    END
+  END en
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 1.050000 ;
+    PORT
+      LAYER met3 ;
+        RECT 2.670 0.000 3.270 0.550 ;
+    END
+  END rst_n
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 11.320 0.000 12.920 17.600 ;
+    END
+  END VPWR
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 0.000 0.000 1.600 17.600 ;
+    END
+  END VGND
+  PIN ro_clk
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 1.045800 ;
+    PORT
+      LAYER met3 ;
+        RECT 12.810 9.240 13.500 10.040 ;
+    END
+  END ro_clk
+  OBS
+      LAYER nwell ;
+        RECT 0.170 3.090 12.690 16.960 ;
+      LAYER li1 ;
+        RECT 0.435 0.830 12.455 16.770 ;
+      LAYER met1 ;
+        RECT 0.020 0.760 12.880 16.840 ;
+      LAYER met2 ;
+        RECT 0.080 0.310 12.810 17.240 ;
+      LAYER met3 ;
+        RECT 0.000 10.440 12.920 17.215 ;
+        RECT 0.000 8.840 12.410 10.440 ;
+        RECT 0.000 0.950 12.920 8.840 ;
+        RECT 0.000 0.335 1.270 0.950 ;
+        RECT 3.670 0.335 12.920 0.950 ;
+      LAYER met4 ;
+        RECT 2.000 0.600 10.920 17.000 ;
+  END
+END ro_custom_macro
+END LIBRARY
+

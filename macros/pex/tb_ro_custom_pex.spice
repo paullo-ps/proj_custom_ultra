@@ -1,0 +1,52 @@
+* Testbench SPICE completo (PEX R+C) para `st_buf_1v8` e `ro_custom_macro` (TT, 25C, 1.80V)
+* Uso direto no terminal (dentro de `projects/proj_custom_ultra/macros/pex/`):
+*   - Modo batch:      ngspice -b tb_ro_custom_pex.spice
+*   - Modo interativo: ngspice tb_ro_custom_pex.spice   (abre graficos na tela)
+*   - Para comparar com o esquematico sem parasitas, troque os `.include` para
+*     `../spice/ro_custom_macro_lvs.spice` (e ajuste a chamada XRO para 5 pinos: en rst_n ro_clk vdd vss).
+
+.lib "/home/paulo/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.include "st_buf_1v8_pex_rc.spice"
+.include "ro_custom_macro_pex_rc.spice"
+
+.param v_sup=1.80
+.temp 25
+
+* Alimentacao 1.80 V
+VDD vdd 0 {v_sup}
+VSS vss 0 0
+
+* 1) Histerese DC da celula unitaria st_buf_1v8 extraida (160 R / 97 C)
+Vin in_dc 0 PWL(0 0  50n {v_sup}  100n 0)
+XST_DC in_dc out_dc vdd vss st_buf_1v8
+Cload_dc out_dc 0 10f
+
+* 2) Ring Oscillator ro_custom_macro extraido (1053 R / 571 C) com partida via rst_n
+Ven   en    0 {v_sup}
+Vrstn rst_n 0 PWL(0 0  10n 0  10.1n {v_sup})
+XRO en rst_n vdd vss ro_clk ro_custom_macro
+Cload_ro ro_clk 0 50f
+
+.control
+tran 20p 250n
+
+* Limiares de chaveamento e histerese VH
+meas tran Vt_plus  FIND v(in_dc) WHEN v(out_dc)=0.90 RISE=1
+meas tran Vt_minus FIND v(in_dc) WHEN v(out_dc)=0.90 FALL=1
+let VH = Vt_plus - Vt_minus
+
+* Frequencia, periodo e potencia media da macro pos-PEX
+meas tran t1 WHEN v(ro_clk)=0.90 RISE=5
+meas tran t2 WHEN v(ro_clk)=0.90 RISE=6
+let T_ro = t2 - t1
+let f_ro = 1 / T_ro
+meas tran Idd_avg AVG i(VDD) FROM=80n TO=180n
+let P_ro_mW = -Idd_avg * 1.80 * 1e3
+
+print Vt_plus Vt_minus VH T_ro f_ro P_ro_mW
+
+* Em modo interativo (`ngspice tb_ro_custom_pex.spice`), exibe histerese completa (ida/volta) e oscilacao:
+plot v(out_dc) vs v(in_dc) retraceplot title 'Histerese st_buf_1v8 (PEX R+C, TT)'
+plot v(rst_n) v(ro_clk) title 'Partida e Oscilacao ro_custom_macro (PEX R+C, TT)'
+.endc
+.end

@@ -1,0 +1,51 @@
+{
+  "DESIGN_NAME": "nco_ring_custom",
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "VERILOG_FILES": [
+    "dir::rtl/nco_ring_custom_1v8/ro_custom_macro_bb.v",
+    "dir::rtl/nco_ring_custom_1v8/comp_nco_core.v",
+    "dir::rtl/nco_ring_custom_1v8/comp_nco_ring_custom.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::rtl/nco_ring_custom_1v8"
+  ],
+  "VERILOG_DEFINES": [
+    "SYNTHESIS"
+  ],
+  "MACROS": {
+    "ro_custom_macro": {
+      "instances": {
+        "u_ro_macro": {
+          "location": [5.52, 10.88],
+          "orientation": "N"
+        }
+      },
+      "gds": ["dir::macros/gds/ro_custom_macro.gds"],
+      "lef": ["dir::macros/lef/ro_custom_macro.lef"],
+      "lib": {
+        "*_tt_025C_1v80": ["dir::macros/lib/ro_custom_macro__tt_025C_1v80.lib"],
+        "*_ss_100C_1v60": ["dir::macros/lib/ro_custom_macro__ss_100C_1v60.lib"],
+        "*_ff_n40C_1v95": ["dir::macros/lib/ro_custom_macro__ff_n40C_1v95.lib"]
+      }
+    }
+  },
+  "FP_PDN_MACRO_HOOKS": [
+    "u_ro_macro VPWR VGND VPWR VGND"
+  ],
+  "FP_PDN_VPITCH": 10.0,
+  "FP_PDN_HPITCH": 10.0,
+  "FP_PDN_VOFFSET": 4.0,
+  "FP_PDN_HOFFSET": 4.0,
+  "CLOCK_PORT": "",
+  "CLOCK_PERIOD": 10.0,
+  "RUN_CTS": false,
+  "PNR_SDC_FILE": "dir::sdc/constraint.sdc",
+  "SIGNOFF_SDC_FILE": "dir::sdc/constraint.sdc",
+  "SYNTH_STRATEGY": "AREA 1",
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 68,
+  "PL_TARGET_DENSITY_PCT": 68,
+  "FP_MACRO_HORIZONTAL_HALO": 0.5,
+  "FP_MACRO_VERTICAL_HALO": 0.5
+}

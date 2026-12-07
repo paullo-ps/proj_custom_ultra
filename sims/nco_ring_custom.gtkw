@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer — nco_ring_custom GLS + SDF (RUN_2026-12-03_14-01-46)
+[*]
+[timestart] 0
+[size] 1440 820
+[pos] -1 -1
+*-18.000000 120000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 240
+[signals_width] 240
+[sst_expanded] 1
+@28
+tb_nco_ring_custom_gls.en
+tb_nco_ring_custom_gls.rst_n
+tb_nco_ring_custom_gls.dut.ro_clk_macro
+tb_nco_ring_custom_gls.dut.ro_clk
+@24
+tb_nco_ring_custom_gls.ftw[23:0]
+@8024
+tb_nco_ring_custom_gls.dut.phase_out[23:0]
+@28
+tb_nco_ring_custom_gls.dut.nco_out
+[pattern_trace] 1
+[pattern_trace] 0

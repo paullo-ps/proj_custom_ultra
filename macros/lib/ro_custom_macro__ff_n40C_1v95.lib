@@ -1,0 +1,43 @@
+library (ro_custom_macro__ff_n40C_1v95) {
+  comment                        : "Ultra-Compact Custom 1.8V Schmitt Ring Oscillator Macro (FF -40C 1.95V)";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1mA";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+  nom_process                    : 1.0;
+  nom_temperature                : -40.0;
+  nom_voltage                    : 1.95;
+
+  cell ("ro_custom_macro") {
+    area : 237.600;
+    is_macro_cell : true;
+    pin("en") {
+      direction : input;
+      capacitance : 0.0105;
+    }
+    pin("ro_clk") {
+      direction : output;
+      capacitance : 0.0010;
+    }
+    pin("rst_n") {
+      direction : input;
+      capacitance : 0.0105;
+    }
+  }
+}

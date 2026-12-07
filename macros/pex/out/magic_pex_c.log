@@ -1,0 +1,35 @@
+unpacking 'https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz' into the Git cache...
+
+Magic 8.3 revision 623 - Compiled on Tue Mar 17 08:19:38 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.530-0-g8afc834
+Cell ro_custom_macro read from current working directory
+Cell st_buf_1v8_row0 read from current working directory
+Cell st_buf_1v8_core read from current working directory
+Cell nand3_dly_1v8 read from current working directory
+Cell moscap_row0_1v8 read from current working directory
+Cell moscap_1v8 read from current working directory
+Cell inv_dly_1v8 read from current working directory
+Cell buf_inv2_1v8 read from current working directory
+Cell buf_inv1_1v8 read from current working directory
+Extracting ro_pexc_tmp into ro_pexc_tmp.ext:
+freeMagic called with NULL argument.
+ro_pexc_tmp: 5 warnings
+Total of 5 warnings.
+exttospice finished.
+=== PEX C-ONLY CONCLUIDA ===

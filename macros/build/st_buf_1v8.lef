@@ -1,0 +1,76 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO st_buf_1v8
+  CLASS BLOCK ;
+  FOREIGN st_buf_1v8 ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 4.900 BY 3.000 ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.756000 ;
+    PORT
+      LAYER met1 ;
+        RECT 0.390 1.210 0.650 1.470 ;
+      LAYER met2 ;
+        RECT 0.390 1.210 0.650 1.470 ;
+    END
+  END A
+  PIN X
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.381150 ;
+    PORT
+      LAYER met1 ;
+        RECT 4.020 0.910 4.280 1.170 ;
+      LAYER met2 ;
+        RECT 4.020 0.910 4.280 1.170 ;
+    END
+  END X
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met1 ;
+        RECT 0.300 2.840 1.300 3.160 ;
+    END
+  END VPWR
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met1 ;
+        RECT 0.300 -0.160 1.300 0.160 ;
+    END
+  END VGND
+  OBS
+      LAYER nwell ;
+        RECT -0.050 1.490 4.950 3.360 ;
+      LAYER li1 ;
+        RECT 0.205 0.000 4.695 3.170 ;
+        RECT 0.205 -0.170 4.660 0.000 ;
+      LAYER met1 ;
+        RECT 0.000 3.160 4.900 3.240 ;
+        RECT 0.000 2.840 0.300 3.160 ;
+        RECT 1.300 2.915 4.900 3.160 ;
+        RECT 0.000 2.560 0.020 2.840 ;
+        RECT 1.580 2.560 4.900 2.915 ;
+        RECT 0.000 0.440 4.900 2.560 ;
+        RECT 0.000 0.160 0.020 0.440 ;
+        RECT 0.000 -0.160 0.300 0.160 ;
+        RECT 1.580 0.085 4.900 0.440 ;
+        RECT 1.300 -0.160 4.900 0.085 ;
+        RECT 0.000 -0.240 4.900 -0.160 ;
+      LAYER met2 ;
+        RECT 3.010 3.000 3.270 3.180 ;
+        RECT 0.390 1.750 4.280 3.000 ;
+        RECT 0.930 1.450 4.280 1.750 ;
+        RECT 0.930 0.930 3.740 1.450 ;
+        RECT 0.390 0.630 3.740 0.930 ;
+        RECT 0.390 0.360 4.280 0.630 ;
+  END
+END st_buf_1v8
+END LIBRARY
+

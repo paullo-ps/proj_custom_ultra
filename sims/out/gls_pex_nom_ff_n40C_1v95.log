@@ -1,0 +1,87 @@
+VCD info: dumpfile out/nco_ring_custom_gls_nom_ff_n40C_1v95.vcd opened for output.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2079: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2100: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2121: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2142: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2163: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2184: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2205: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2226: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2247: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2268: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2289: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2310: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2331: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2352: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2373: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2394: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2415: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2436: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2457: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2478: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2499: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2520: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2541: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2562: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2583: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2604: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2625: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2646: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2667: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2688: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2709: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2730: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2751: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2772: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2793: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2814: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2835: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2856: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2877: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2898: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2919: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2940: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2961: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:2982: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3003: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3024: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3045: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3066: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3087: TIMINGCHECK not supported.
+SDF WARNING: ../top_nco_hd/runs/RUN_2026-12-03_14-01-46/final/sdf/nom_ff_n40C_1v95/nco_ring_custom__nom_ff_n40C_1v95.sdf:3108: TIMINGCHECK not supported.
+[PASS] Reset inicial limpo: phase_out=0x000000 nco_out=0
+================================================================================
+ GLS + SDF `nco_ring_custom` | T_ro = 7.420 ns | f_ro = 134.771 MHz
+================================================================================
+[PASS] 01)  1.00 MHz | FTW=0x028f5c ( 167772) | f_esp=  1.348 MHz | f_med=  1.348 MHz | err= 0.00% | T_min/max=742.00/742.00 ns (Jpp= 0.00 ns) | q_err= +1.29 Hz
+[PASS] 02)  1.35 MHz | FTW=0x0374bc ( 226492) | f_esp=  1.819 MHz | f_med=  1.821 MHz | err= 0.10% | T_min/max=549.08/549.08 ns (Jpp= 0.00 ns) | q_err= +3.34 Hz
+[PASS] 03)  2.00 MHz | FTW=0x051eb8 ( 335544) | f_esp=  2.695 MHz | f_med=  2.695 MHz | err= 0.00% | T_min/max=371.00/371.00 ns (Jpp= 0.00 ns) | q_err= +2.57 Hz
+[PASS] 04)  2.50 MHz | FTW=0x066666 ( 419430) | f_esp=  3.369 MHz | f_med=  3.369 MHz | err= 0.00% | T_min/max=296.80/296.80 ns (Jpp= 0.00 ns) | q_err= +3.21 Hz
+[PASS] 05)  3.75 MHz | FTW=0x09999a ( 629146) | f_esp=  5.054 MHz | f_med=  5.048 MHz | err= 0.12% | T_min/max=192.92/200.34 ns (Jpp= 7.42 ns) | q_err= -3.21 Hz
+[PASS] 06)  5.00 MHz | FTW=0x0ccccd ( 838861) | f_esp=  6.739 MHz | f_med=  6.739 MHz | err= 0.00% | T_min/max=148.40/148.40 ns (Jpp= 0.00 ns) | q_err= -1.61 Hz
+[PASS] 07)  6.25 MHz | FTW=0x100000 (1048576) | f_esp=  8.423 MHz | f_med=  8.423 MHz | err= 0.00% | T_min/max=118.72/118.72 ns (Jpp= 0.00 ns) | q_err= +0.00 Hz
+[PASS] 08)  7.50 MHz | FTW=0x133333 (1258291) | f_esp= 10.108 MHz | f_med= 10.076 MHz | err= 0.31% | T_min/max= 96.46/103.88 ns (Jpp= 7.42 ns) | q_err= +1.61 Hz
+[PASS] 09) 10.00 MHz | FTW=0x19999a (1677722) | f_esp= 13.477 MHz | f_med= 13.477 MHz | err= 0.00% | T_min/max= 74.20/ 74.20 ns (Jpp= 0.00 ns) | q_err= -3.21 Hz
+[PASS] 10) 12.50 MHz | FTW=0x200000 (2097152) | f_esp= 16.846 MHz | f_med= 16.846 MHz | err= 0.00% | T_min/max= 59.36/ 59.36 ns (Jpp= 0.00 ns) | q_err= +0.00 Hz
+[PASS] 11) 14.80 MHz | FTW=0x25e354 (2483028) | f_esp= 19.946 MHz | f_med= 19.966 MHz | err= 0.10% | T_min/max= 44.52/ 51.94 ns (Jpp= 7.42 ns) | q_err= -0.26 Hz
+[PASS] 12) 16.00 MHz | FTW=0x28f5c3 (2684355) | f_esp= 21.563 MHz | f_med= 21.563 MHz | err= 0.00% | T_min/max= 44.52/ 51.94 ns (Jpp= 7.42 ns) | q_err= -3.53 Hz
+[PASS] 13) 18.75 MHz | FTW=0x300000 (3145728) | f_esp= 25.270 MHz | f_med= 25.270 MHz | err= 0.00% | T_min/max= 37.10/ 44.52 ns (Jpp= 7.42 ns) | q_err= -0.00 Hz
+[PASS] 14) 20.00 MHz | FTW=0x333333 (3355443) | f_esp= 26.954 MHz | f_med= 26.954 MHz | err= 0.00% | T_min/max= 37.10/ 37.10 ns (Jpp= 0.00 ns) | q_err= +1.61 Hz
+[PASS] 15) 22.33 MHz | FTW=0x392c60 (3746912) | f_esp= 30.099 MHz | f_med= 30.173 MHz | err= 0.25% | T_min/max= 29.68/ 37.10 ns (Jpp= 7.42 ns) | q_err= -3.88 Hz
+[PASS] 16) 25.00 MHz | FTW=0x400000 (4194304) | f_esp= 33.693 MHz | f_med= 33.693 MHz | err= 0.00% | T_min/max= 29.68/ 29.68 ns (Jpp= 0.00 ns) | q_err= +0.00 Hz
+[PASS] 17) 28.13 MHz | FTW=0x480000 (4718592) | f_esp= 37.904 MHz | f_med= 37.830 MHz | err= 0.19% | T_min/max= 22.26/ 29.68 ns (Jpp= 7.42 ns) | q_err= -0.00 Hz
+[PASS] 18) 31.42 MHz | FTW=0x506cbe (5270718) | f_esp= 42.340 MHz | f_med= 42.281 MHz | err= 0.14% | T_min/max= 22.26/ 29.68 ns (Jpp= 7.42 ns) | q_err= -1.90 Hz
+[PASS] 19) 33.33 MHz | FTW=0x555555 (5592405) | f_esp= 44.924 MHz | f_med= 44.924 MHz | err= 0.00% | T_min/max= 22.26/ 22.26 ns (Jpp= 0.00 ns) | q_err= +2.23 Hz
+[PASS] 20) 37.50 MHz | FTW=0x600000 (6291456) | f_esp= 50.539 MHz | f_med= 50.539 MHz | err= 0.00% | T_min/max= 14.84/ 22.26 ns (Jpp= 7.42 ns) | q_err= -0.00 Hz
+[PASS] 21) 40.00 MHz | FTW=0x666666 (6710886) | f_esp= 53.908 MHz | f_med= 53.908 MHz | err= 0.00% | T_min/max= 14.84/ 22.26 ns (Jpp= 7.42 ns) | q_err= +3.21 Hz
+[PASS] 22) 43.75 MHz | FTW=0x700000 (7340032) | f_esp= 58.962 MHz | f_med= 59.240 MHz | err= 0.47% | T_min/max= 14.84/ 22.26 ns (Jpp= 7.42 ns) | q_err= -0.00 Hz
+[PASS] 23) 46.50 MHz | FTW=0x770a3d (7801405) | f_esp= 62.668 MHz | f_med= 62.684 MHz | err= 0.03% | T_min/max= 14.84/ 22.26 ns (Jpp= 7.42 ns) | q_err= +3.53 Hz
+[PASS] 24) 50.00 MHz | FTW=0x800000 (8388608) | f_esp= 67.385 MHz | f_med= 67.385 MHz | err= 0.00% | T_min/max= 14.84/ 14.84 ns (Jpp= 0.00 ns) | q_err= +0.00 Hz
+[PASS] FTW=0 manteve fase estavel em 0x79dc31
+[PASS] Congelamento en=0 validado (0 bordas em ro_clk, phase=0xf9dc33)
+[PASS] Retomada en=1 sem estados X (phase=0x79dc35)
+[PASS] Reset a quente rst_n=0 limpou phase_out=0x000000
+================================================================================
+ RESUMO GLS: PASS=29 | FAIL=0
+================================================================================
+tb_nco_ring_custom_gls.v:291: $finish called at 35473431 (1ps)

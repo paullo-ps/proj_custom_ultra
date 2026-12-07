@@ -1,0 +1,22 @@
+| units: 500000 tech: sky130A format: MIT
+x A a_119_338# VPWR VPWR s=5208,230 d=9912,454 l=30 w=168 x=365 y=338 sky130_fd_pr__pfet_01v8
+x a_211_86# VGND X VGND s=7434,370 d=7434,370 l=30 w=126 x=769 y=86 sky130_fd_pr__nfet_01v8
+x a_211_86# VPWR X VPWR s=7434,370 d=3906,188 l=30 w=126 x=769 y=380 sky130_fd_pr__pfet_01v8
+x A a_119_86# a_211_86# VGND s=2604,146 d=2604,146 l=30 w=84 x=181 y=86 sky130_fd_pr__nfet_01v8
+x A a_119_86# VGND VGND s=2604,146 d=4956,286 l=30 w=84 x=365 y=86 sky130_fd_pr__nfet_01v8
+x A a_119_338# a_211_86# VPWR s=5208,230 d=5208,230 l=30 w=168 x=181 y=338 sky130_fd_pr__pfet_01v8
+x A VPWR a_119_338# VPWR s=9912,454 d=5208,230 l=30 w=168 x=89 y=338 sky130_fd_pr__pfet_01v8
+x a_211_86# X VPWR VPWR s=3906,188 d=7434,370 l=30 w=126 x=861 y=380 sky130_fd_pr__pfet_01v8
+x A VGND a_119_86# VGND s=4956,286 d=2604,146 l=30 w=84 x=89 y=86 sky130_fd_pr__nfet_01v8
+x A a_211_86# a_119_338# VPWR s=5208,230 d=5208,230 l=30 w=168 x=273 y=338 sky130_fd_pr__pfet_01v8
+x a_211_86# a_119_86# VPWR VGND s=4956,286 d=4956,286 l=30 w=84 x=567 y=86 sky130_fd_pr__nfet_01v8
+x a_211_86# a_119_338# VGND VPWR s=9912,454 d=9912,454 l=30 w=168 x=567 y=338 sky130_fd_pr__pfet_01v8
+x A a_211_86# a_119_86# VGND s=2604,146 d=2604,146 l=30 w=84 x=273 y=86 sky130_fd_pr__nfet_01v8
+R X 817
+R A 3316
+C VPWR0 2.1
+R VPWR 8569
+R VGND 5381
+R a_119_86# 1392
+R a_119_338# 2869
+R a_211_86# 3211
